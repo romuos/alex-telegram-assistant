@@ -1,0 +1,13 @@
+{
+  "name": "alex-telegram-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI Telegram bot powered by OpenRouter",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
